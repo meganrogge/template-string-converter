@@ -69,6 +69,7 @@ You can customize the extension behavior in your VS Code settings (`settings.jso
 | `template-string-converter.convertOutermostQuotes` | `boolean` | `false` | For nested strings, converts the outermost quotes to backticks. |
 | `template-string-converter.convertWithinTemplateString` | `boolean` | `true` | Enables conversion inside already existing template strings. |
 | `template-string-converter.validLanguages` | `array` | `[...]` | Languages where the extension is active. |
+| `template-string-converter.filesExcluded` | `array` | `[]` | Glob patterns for files and folders excluded from automatic conversion. |
 
 ---
 
